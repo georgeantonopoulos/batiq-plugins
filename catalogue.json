@@ -4,31 +4,31 @@
     {
       "id": "sam3",
       "name": "SAM3",
-      "tagline": "Mattes from a click: Segment Anything 3 tracks the object through the shot.",
-      "version": "0.3.2",
+      "tagline": "Mattes from a click: Segment Anything 3 tracks the object through the shot, and can give you motion vectors and ST maps.",
+      "version": "0.5.0",
       "downloads": {
         "linux-x64": {
-          "url": "https://github.com/georgeantonopoulos/batiq-plugins/releases/download/sam3-v0.3.2/batiq-sam3-0.3.2-linux-x64.zip",
-          "sha256": "8c4227074035cefb0634081d048337c9755658177123237fb535cde89fa34be8",
-          "size": 511349
+          "url": "https://github.com/georgeantonopoulos/batiq-plugins/releases/download/sam3-v0.5.0/batiq-sam3-0.5.0-linux-x64.zip",
+          "sha256": "23bf569d89d0010204f06a9de25b4f521767ac552c94607f818e9f3d31b0eb55",
+          "size": 536131
         },
         "macos-arm64": {
-          "url": "https://github.com/georgeantonopoulos/batiq-plugins/releases/download/sam3-v0.3.2/batiq-sam3-0.3.2-macos-arm64.zip",
-          "sha256": "ba97b49e58ae4dac5cd9d9bdeab1539be8e6c9b0067d6576dd11dc1b946c9834",
-          "size": 461877
+          "url": "https://github.com/georgeantonopoulos/batiq-plugins/releases/download/sam3-v0.5.0/batiq-sam3-0.5.0-macos-arm64.zip",
+          "sha256": "936af6ee181ca3af5d57fd5b223f269eecf3100ce5238105b944041a9361a22c",
+          "size": 486200
         },
         "macos-x64": {
-          "url": "https://github.com/georgeantonopoulos/batiq-plugins/releases/download/sam3-v0.3.2/batiq-sam3-0.3.2-macos-x64.zip",
-          "sha256": "fb5e0ffb21c313535af60110fe4928e97fc5078987de80ed6a084f67710e7742",
-          "size": 484660
+          "url": "https://github.com/georgeantonopoulos/batiq-plugins/releases/download/sam3-v0.5.0/batiq-sam3-0.5.0-macos-x64.zip",
+          "sha256": "56a468c1e92f02c142d737c13329bfb4c75630a797c5b776c4c870ec559cccd7",
+          "size": 511326
         },
         "windows-x64": {
-          "url": "https://github.com/georgeantonopoulos/batiq-plugins/releases/download/sam3-v0.3.2/batiq-sam3-0.3.2-windows-x64.zip",
-          "sha256": "b0834dadb62b3a19e00f99801310b80c027c8deffeb4885afe58af3eb8f6a105",
-          "size": 755752
+          "url": "https://github.com/georgeantonopoulos/batiq-plugins/releases/download/sam3-v0.5.0/batiq-sam3-0.5.0-windows-x64.zip",
+          "sha256": "9172044647b64b56806eeec664984765bbb49404d77bcb4acff8aca277cf2043",
+          "size": 785272
         }
       },
-      "needs": "Builds a Python environment with PyTorch (about 1 GB) on first use, then fetches Meta's SAM3 weights (3.4 GB) from Hugging Face, which asks you to accept Meta's licence first.",
+      "needs": "Needs BATIQ 0.5.2 or newer. Builds a Python environment with PyTorch (about 1 GB) on first use, then fetches Meta's SAM3 weights (3.4 GB) from Hugging Face, which asks you to accept Meta's licence first. Motion adds RAFT optical flow (21 MB).",
       "repository": "https://github.com/georgeantonopoulos/batiq-plugins"
     },
     {
